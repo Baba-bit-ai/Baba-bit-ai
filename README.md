@@ -52,9 +52,9 @@ I believe great engineering comes from curiosity, continuous learning, and colla
 
 ### Embedded Systems & Hardware
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=arduino,raspberrypi,linux](https://skillicons.dev/icons?i=arduino,raspberrypi,linux)" />
-\</p>
+<p>
+<img src="[https://skillicons.dev/icons?i=arduino,raspberrypi,linux](https://skillicons.dev/icons?i=arduino,raspberrypi,linux)" />
+</p>
 
 - ESP32 / ESP-IDF
 - STM32 / ARM Cortex-M
@@ -66,9 +66,9 @@ I believe great engineering comes from curiosity, continuous learning, and colla
 
 ### Development Tools & Platforms
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=git,github,docker,cmake,linux,vscode,platformio,ubuntu](https://skillicons.dev/icons?i=git,github,docker,cmake,linux,vscode,platformio,ubuntu)" />
-\</p>
+<p>
+<img src="[https://skillicons.dev/icons?i=git,github,docker,cmake,linux,vscode,platformio,ubuntu](https://skillicons.dev/icons?i=git,github,docker,cmake,linux,vscode,platformio,ubuntu)" />
+</p>
 
 - GCC / GDB / OpenOCD
 - CMake / Ninja / Make
@@ -78,9 +78,9 @@ I believe great engineering comes from curiosity, continuous learning, and colla
 
 ### AI & Emerging Technologies
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=python,pytorch,tensorflow](https://skillicons.dev/icons?i=python,pytorch,tensorflow)" />
-\</p>
+<p>
+<img src="[https://skillicons.dev/icons?i=python,pytorch,tensorflow](https://skillicons.dev/icons?i=python,pytorch,tensorflow)" />
+</p>
 
 - Edge AI & TinyML
 - Computer Vision
@@ -121,37 +121,37 @@ My approach is based on:
 
 ## 📊 GitHub Analytics
 
-\<div align="center">
+<div align="center">
 
-\<img height="180" src="[https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true\&include_all_commits=true)" />
+<img height="180" src="[https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true\&include_all_commits=true)" />
 
-\<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true)" />
 
-\<br/>
+<br/>
 
-\<img width="75%" src="[https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=YOUR_USERNAME\&theme=tokyonight\&hide_border=true)" />
+<img width="75%" src="[https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=YOUR_USERNAME\&theme=tokyonight\&hide_border=true)" />
 
-\</div>
+</div>
 
 ---
 
 ## 🏆 GitHub Achievements
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=6](https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME\&theme=tokyonight\&no-frame=true\&no-bg=true\&margin-w=10\&column=6)" width="100%" />
+<img src="[https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=6](https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME\&theme=tokyonight\&no-frame=true\&no-bg=true\&margin-w=10\&column=6)" width="100%" />
 
-\</div>
+</div>
 
 ---
 
 ## 📈 Contribution Activity
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME\&theme=tokyo-night\&hide_border=true\&area=true)" width="100%"/>
+<img src="[https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME\&theme=tokyo-night\&hide_border=true\&area=true)" width="100%"/>
 
-\</div>
+</div>
 
 ---
 
@@ -161,22 +161,22 @@ I'm always interested in connecting with engineers, developers, researchers, and
 
 Whether it's embedded systems, hardware development, open-source projects, or innovative technology, I'm happy to collaborate and exchange ideas.
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://github.com/Baba-bit-ai](https://github.com/Baba-bit-ai)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
+<a href="[https://github.com/Baba-bit-ai](https://github.com/Baba-bit-ai)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> </a>
 
-\<a href="[https://www.linkedin.com/in/YOUR_LINKEDIN/](https://www.linkedin.com/in/YOUR_LINKEDIN/)"> \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a>
+<a href="[https://www.linkedin.com/in/YOUR_LINKEDIN/](https://www.linkedin.com/in/YOUR_LINKEDIN/)"> \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> </a>
 
-\<a href="mailto\:YOUR_EMAIL"> \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/> \</a>
+<a href="mailto\:YOUR_EMAIL"> \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/> </a>
 
-\</div>
+</div>
 
 ---
 
-\<div align="center">
+<div align="center">
 
 ### 💡 Build. Experiment. Innovate. Repeat.
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:2C5364,50:203A43,100:0F2027\&height=120\&section=footer)" width="100%"/>
+<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:2C5364,50:203A43,100:0F2027\&height=120\&section=footer)" width="100%"/>
 
-\</div>
+</div>
