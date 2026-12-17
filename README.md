@@ -46,10 +46,9 @@ I believe great engineering comes from curiosity, continuous learning, and colla
 ## 🛠️ Technology Stack
 
 ### Programming Languages
-
-\<p>
-\<img src="[https://skillicons.dev/icons?i=c,cpp,python,bash,js](https://skillicons.dev/icons?i=c,cpp,python,bash,js)" />
-\</p>
+<p>
+<img src="[https://skillicons.dev/icons?i=c,cpp,python,bash,js](https://skillicons.dev/icons?i=c,cpp,python,bash,js)"
+</p>
 
 ### Embedded Systems & Hardware
 
