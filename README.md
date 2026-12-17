@@ -1,18 +1,20 @@
-\<!-- ================= HEADER ================= -->
+<!-- ================= HEADER ================= -->
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Dhruv&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Embedded%20Systems%20Architect%20%7C%20Hardware%20%7C%20Software%20%7C%20Firmware&descAlignY=55&descSize=16](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:203A43,100:2C5364\&height=220\&section=header\&text=Dhruv\&fontSize=65\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=35\&desc=Embedded%20Systems%20Architect%20%7C%20Hardware%20%7C%20Software%20%7C%20Firmware\&descAlignY=55\&descSize=16)" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Dhruv&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Embedded%20Systems%20Architect%20%7C%20Hardware%20%7C%20Software%20%7C%20Firmware&descAlignY=55&descSize=16" width="100%"/>
 
-\<h2>
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Embedded+Systems+Architect;Hardware+%7C+Software+%7C+Firmware+Developer;Microcontrollers+%26+Embedded+Linux;VHDL+%7C+Digital+Electronics+%7C+FPGA;IoT+%7C+Edge+AI+%7C+Electronics+Research](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=20\&duration=3000\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=700\&lines=Embedded+Systems+Architect;Hardware+%7C+Software+%7C+Firmware+Developer;Microcontrollers+%26+Embedded+Linux;VHDL+%7C+Digital+Electronics+%7C+FPGA;IoT+%7C+Edge+AI+%7C+Electronics+Research)" alt="Typing SVG" />
-\</h2>
+<br>
 
-\<p>
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=YOUR_USERNAME\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile views"/>
-\</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Embedded+Systems+Architect;Hardware+%7C+Software+%7C+Firmware+Developer;Microcontrollers+%26+Embedded+Linux;VHDL+%7C+Digital+Electronics+%7C+FPGA;IoT+%7C+Edge+AI+%7C+Electronics+Research" alt="Typing SVG"/>
 
-\</div>
+<br><br>
+
+<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views"/>
+
+</div>
+
+---
 
 ---
 
