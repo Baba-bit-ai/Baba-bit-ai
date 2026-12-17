@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Dhruv&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Embedded%20Systems%20Architect%20%7C%20Hardware%20%7C%20Software%20%7C%20Firmware&descAlignY=55&descSize=16" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Baba-bit-ai&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Embedded%20Systems%20Architect%20%7C%20Hardware%20%7C%20Software%20%7C%20Firmware&descAlignY=55&descSize=16" width="100%"/>
 
 <br>
 
